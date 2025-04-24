@@ -1,0 +1,147 @@
+[
+    {
+      "id": 1,
+      "name": "Barrister Kamal Hossain",
+      "specialization": "Constitutional law && human rights expert",
+      "license_no": "BD-2025-001",
+      "available": true,
+      "experience": "40+ Years Experiance",
+      "available_day": ["Sunday", "Monday", "Wednesday"],
+      "fee_tk": 5000,
+      "image_url": " https://i.ibb.co.com/Gf3XHVDp/images.jpg",
+      "description": "Dr. Kamal Hossain is a pioneer of constitutional law in Bangladesh with unmatched legal expertise."
+    }, 
+    {
+      "id": 2,
+      "name": "Adv. Anisul Haque",
+      "specialization": " Criminal law && legislative affairs expert",
+      "license_no": "BD-2025-002",
+      "available": true,
+      "experience": "30+ Years Experiance",
+      "available_day": ["Monday", "Tuesday"],
+      "fee_tk": 4500,
+      "image_url": "https://i.ibb.co.com/6JfjKhB0/1670217957742.jpg",
+      "description": "Renowned for her work in human rights and public interest litigation."
+    },  
+    {
+      "id": 3,
+      "name": "Barrister Sara Hossain",
+      "specialization": "Human rights && constitutional law expert",
+      "license_no": "BD-2025-003",
+      "available": true,
+      "experience": "6+ Years Experiance",
+      "available_day": ["Tuesday", "Thursday"],
+      "fee_tk": 4000,
+      "image_url": "https://i.ibb.co.com/kgdf3czY/sara-hossain.webp",
+      "description": "Former Minister of Law, known for strategic criminal defense."
+    },
+    {
+      "id": 4,
+      "name": "Adv. Afrin Jahan Khan",
+      "specialization": "Civil litigation && corporate law expert",
+      "license_no": "BD-2025-004",
+      "available": true,
+      "experience": "8+ Years Experiance",
+      "available_day": ["Sunday", "Wednesday"],
+      "fee_tk": 5500,
+      "image_url": "https://i.ibb.co.com/27BW8wr0/ADVOCATE-AFRIN-JAHAN-KHAN.jpg",
+      "description": "One of Bangladesh’s top civil and corporate lawyers."
+    },
+    {
+      "id": 5,
+      "name": "Barrister  Sayedul Haque ",
+      "specialization": "Constitutional drafting && election law expert",
+      "license_no": "BD-2025-005",
+      "available": false,
+      "experience": "25+ Years Experiance",
+      "available_day": ["Monday", "Thursday"],
+      "fee_tk": 6000,
+      "image_url": "https://i.ibb.co.com/0yhgDynt/sumon-20190616204055.jpg",
+      "description": "Member of the constitution drafting committee of 1972."
+    },
+    {
+      "id": 6,
+      "name": "Barrister Mehzabin Khanam",
+      "specialization": "Criminal prosecution && state affairs expert",
+      "license_no": "BD-2025-006",
+      "available": true,
+      "experience": "15+ Years Experiance",
+      "available_day": ["Sunday", "Tuesday"],
+      "fee_tk": 4200,
+      "image_url": "https://i.ibb.co.com/Z662jRj3/Barrister-Mehzabin-Khan.jpg",
+      "description": "Former Attorney General, specialist in state and criminal cases."
+    },
+    {
+      "id": 7,
+      "name": "Barrister Nuzhath Islam",
+      "specialization": "Company law && mergers & acquisitions expert",
+      "license_no": "BD-2025-007",
+      "available": true,
+      "experience": "12+ Years Experiance",
+      "available_day": ["Tuesday", "Friday"],
+      "fee_tk": 4800,
+      "image_url": "https://i.ibb.co.com/sJW1ZFft/BARRISTER-NUZHATH-ISLAM.jpg",
+      "description": "Expert in corporate compliance and business restructuring."
+    },
+    {
+      "id": 8,
+      "name": "Adv. Sultana Kamal",
+      "specialization": "Human rights && women's rights expert",
+      "license_no": "BD-2025-008",
+      "available": false,
+      "experience": "15+ Years Experiance",
+      "available_day": ["Wednesday", "Thursday"],
+      "fee_tk": 3900,
+      "image_url": "https://i.ibb.co.com/6JqjmhpW/images-1.jpg",
+      "description": "Well-known activist and former advisor to caretaker government."
+    },
+    {
+      "id": 9,
+      "name": "Adv. Suham Butala",
+      "specialization": "Constitutional law && administrative law expert",
+      "license_no": "BD-2025-009",
+      "available": true,
+      "experience": "17+ Years Experiance",
+      "available_day": ["Sunday", "Thursday"],
+      "fee_tk": 5100,
+      "image_url": "https://i.ibb.co.com/k2hQJQTs/Soham-Butala.jpg",
+      "description": "Prominent constitutional expert and legal academic."
+    },
+    {
+      "id": 10,
+      "name": "Barrister Fahmidul Haque",
+      "specialization": "Media law && freedom of expression expert",
+      "license_no": "BD-2025-010",
+      "available": true,
+      "experience": "18+ Years Experiance",
+      "available_day": ["Monday", "Wednesday"],
+      "fee_tk": 3500,
+      "image_url": "https://i.ibb.co.com/dwyrXD10/Jpg-720-rotated.webp",
+      "description": "Fights for journalists’ rights and freedom of speech."
+    },
+    {
+      "id": 11,
+      "name": "Adv. Fazle Noor Taposh",
+      "specialization": "Municipal law && criminal defense expert",
+      "license_no": "BD-2025-011",
+      "available": false,
+      "experience": "20+ Years Experiance",
+      "available_day": ["Wednesday", "Friday"],
+      "fee_tk": 4600,
+      "image_url": "https://i.ibb.co.com/xSzGHbJf/four.jpg",
+      "description": "Also serving as the mayor of Dhaka South."
+    },
+    {
+      "id": 12,
+      "name": "Adv. Abidur Rahman",
+      "specialization": "Family law && property disputes expert",
+      "license_no": "BD-2025-012",
+      "available": true,
+      "experience": "32+ Years Experiance",
+      "available_day": ["Sunday", "Tuesday", "Thursday"],
+      "fee_tk": 6700,
+      "image_url": "https://i.ibb.co.com/99Q0TVXv/1720017543452.jpg",
+      "description": "Dedicated to helping families with compassion and care."
+    }
+  ]
+  
